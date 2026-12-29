@@ -3,3 +3,8 @@ node_modules
 dist
 .env
 *.log
+node_modules/
+.next/
+dist/
+build/
+coverage/
